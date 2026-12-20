@@ -94,7 +94,7 @@ const Navbar = () => {
             </a>
           ))}
           <a href={tel} className={btnDark + " !py-2"}>
-            Call<span className="hidden lg:inline"></span>
+            Call Now<span className="hidden lg:inline"></span>
           </a>
         </nav>
 

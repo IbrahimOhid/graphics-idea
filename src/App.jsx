@@ -2,13 +2,14 @@ import { useState } from "react";
 import { Routes, Route, Link, Navigate } from "react-router-dom";
 import Navbar from "./components/Navbar/Navbar";
 import Hero from "./components/Hero/Hero";
+import Services from "./components/Services/Services";
 
 // ====== এখানে আপনার আসল তথ্য বসান ======
 const SHOP = {
   name: "Graphics Idea",
   tagline: "Printing and Suppliers",
   phone: "+880 1813-929191",
-  address: "রাহেলা কমপ্লেক্স, বদরমোকাম মসজিদের পার্শ্বে, সদর, কক্সবাজার।",
+  address: "Thana Road, beside Badar Mokam Mosque, Sadar, Cox's Bazar 4700",
   email: "g.ideacox@gmail.com",
 };
 
@@ -34,26 +35,7 @@ const btnDark =
 
 
 
-function Services() {
-  return (
-    <section id="services" className="bg-ink text-white">
-      <div className="mx-auto max-w-6xl px-5 py-16 md:py-24">
-        <h2 className="font-display text-3xl font-bold leading-[1.3] md:text-5xl">আমাদের সেবাসমূহ</h2>
-        <p className="mt-3 text-lg text-white/70">সহ সব ধরনের ছাপার কাজ করা হয়।</p>
 
-        <ul className="mt-10 grid gap-x-16 md:grid-cols-2">
-          {SERVICES.map(([bn, en]) => (
-            <li key={en} className="flex items-baseline gap-4 border-b border-white/25 py-4">
-              <span className="text-brand" aria-hidden="true">◆</span>
-              <span className="font-display text-xl font-semibold md:text-2xl">{bn}</span>
-              <span className="ml-auto text-right text-sm text-white/60">{en}</span>
-            </li>
-          ))}
-        </ul>
-      </div>
-    </section>
-  );
-}
 
 function Crests() {
   return (
@@ -130,7 +112,7 @@ function Home() {
       <Navbar/>
       <main>
         <Hero/>
-        <Services />
+        <Services/>
         <Crests />
         <Contact />
       </main>

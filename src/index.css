@@ -1,3 +1,6 @@
+/*font start */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
 @import "tailwindcss";
 
 @theme {
@@ -5,11 +8,25 @@
   --color-brand: #f7931e;
   --color-sky: #abe0fb;
   --color-mist: #eaf6fe;
-  --font-sans: "Hind Siliguri", sans-serif;
-  --font-display: "Anek Bangla", "Hind Siliguri", sans-serif;
+  --font-sans: "Poppins", sans-serif;
 }
 
-html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-body { font-family: var(--font-sans); color: var(--color-ink); background: #fff; }
-a:focus-visible, button:focus-visible { outline: 3px solid var(--color-brand); outline-offset: 3px; }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+body {
+  font-family: var(--font-sans);
+  color: var(--color-ink);
+  background: #fff;
+}
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--color-brand);
+  outline-offset: 3px;
+}
