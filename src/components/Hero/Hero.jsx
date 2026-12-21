@@ -1,7 +1,7 @@
 const btnDark =
-  "inline-flex items-center justify-center rounded-full bg-ink px-7 py-3 font-semibold text-white transition-colors hover:bg-brand hover:text-ink";
+  "inline-flex w-full items-center justify-center rounded-full bg-ink px-7 py-3 font-semibold text-white transition-colors hover:bg-brand hover:text-ink lg:w-auto";
 const btnLine =
-  "inline-flex items-center justify-center rounded-full border-2 border-ink px-7 py-3 font-semibold transition-colors hover:bg-ink hover:text-white";
+  "inline-flex w-full items-center justify-center rounded-full border-2 border-ink px-7 py-3 font-semibold transition-colors hover:bg-ink hover:text-white lg:w-auto";
 
 // Crop marks: the corner guides printers use when trimming a job
 const marks = [
@@ -64,11 +64,6 @@ const ServicesOrbit = () => (
       <div className="absolute left-1/2 top-1/2 h-[74cqw] w-[74cqw] -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-dashed border-ink/30" />
 
       {/* Pulse rings */}
-      <div className="ig-pulse absolute left-1/2 top-1/2 h-[46cqw] w-[46cqw] rounded-full border-2 border-brand" />
-      <div
-        className="ig-pulse absolute left-1/2 top-1/2 h-[46cqw] w-[46cqw] rounded-full border-2 border-brand"
-        style={{ animationDelay: "1.7s" }}
-      />
 
       {/* Orbiting services */}
       <div className="ig-orbit absolute inset-0" aria-hidden="true">
@@ -132,7 +127,7 @@ const Hero = () => {
               more, printed in true-to-life color.
             </p>
 
-            <div className="mt-8 flex flex-wrap gap-4">
+            <div className="mt-8 flex flex-col gap-4 lg:flex-row">
               <a href="#services" className={btnDark}>
                 View our services
               </a>
