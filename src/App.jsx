@@ -4,6 +4,7 @@ import Navbar from "./components/Navbar/Navbar";
 import Hero from "./components/Hero/Hero";
 import Services from "./components/Services/Services";
 
+
 // ====== এখানে আপনার আসল তথ্য বসান ======
 const SHOP = {
   name: "Graphics Idea",
@@ -109,6 +110,7 @@ function Footer() {
 function Home() {
   return (
     <>
+    
       <Navbar/>
       <main>
         <Hero/>
