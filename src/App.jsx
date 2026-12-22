@@ -3,6 +3,8 @@ import { Routes, Route, Link, Navigate } from "react-router-dom";
 import Navbar from "./components/Navbar/Navbar";
 import Hero from "./components/Hero/Hero";
 import Services from "./components/Services/Services";
+import Crests from "./components/Crests/Crests";
+import Contact from "./components/Contact/Contact";
 
 
 // ====== এখানে আপনার আসল তথ্য বসান ======
@@ -38,59 +40,8 @@ const btnDark =
 
 
 
-function Crests() {
-  return (
-    <section id="crests" className="bg-mist">
-      <div className="mx-auto grid max-w-6xl items-center gap-12 px-5 py-16 md:grid-cols-2 md:py-24">
-        <div className="mx-auto w-full max-w-sm rounded-full border-[14px] border-black/15 bg-white p-8">
-          <img src="/crests.jpg" alt="বিভিন্ন ডিজাইনের ক্রেস্ট" className="w-full" />
-        </div>
-        <div>
-          <h2 className="font-display text-3xl font-bold leading-[1.3] md:text-5xl">ক্রেস্টের কালেকশন আছে</h2>
-          <p className="mt-5 max-w-md text-lg leading-relaxed text-black/70">
-            সম্মাননা, পুরস্কার বা স্মারক উপহারের জন্য বিভিন্ন ডিজাইনের ক্রেস্ট আমাদের কাছে পাওয়া যায়।
-            পছন্দের ডিজাইন দেখতে ও দাম জানতে সরাসরি যোগাযোগ করুন।
-          </p>
-          <a href="#contact" className={btnDark + " mt-8"}>ক্রেস্টের খোঁজ নিন</a>
-        </div>
-      </div>
-    </section>
-  );
-}
 
-function Contact() {
-  const rows = [
-    ["ফোন", SHOP.phone, `tel:${SHOP.phone}`],
-    ["ঠিকানা", SHOP.address],
-    ["ইমেইল", SHOP.email, `mailto:${SHOP.email}`],
-  ];
-  return (
-    <section id="contact" className="bg-white">
-      <div className="mx-auto grid max-w-6xl items-center gap-12 px-5 py-16 md:grid-cols-[1.4fr_1fr] md:py-24">
-        <div>
-          <h2 className="font-display text-3xl font-bold leading-[1.3] md:text-5xl">
-            অর্ডার দিতে বা দাম জানতে যোগাযোগ করুন
-          </h2>
-          <dl className="mt-8">
-            {rows.map(([label, value, href]) => (
-              <div key={label} className="flex gap-6 border-b border-black/15 py-4">
-                <dt className="w-20 shrink-0 font-semibold text-black/60">{label}</dt>
-                <dd className="text-lg font-medium">
-                  {href ? <a href={href} className="hover:text-brand">{value}</a> : value}
-                </dd>
-              </div>
-            ))}
-          </dl>
-        </div>
 
-        <div className="mx-auto w-56 rounded-2xl border-2 border-ink p-4 text-center">
-          <img src="/qr.jpg" alt="QR কোড" className="w-full" />
-          <p className="mt-2 text-sm font-semibold text-black/70">Scan Here</p>
-        </div>
-      </div>
-    </section>
-  );
-}
 
 function Footer() {
   const year = new Date().getFullYear().toLocaleString("bn-BD", { useGrouping: false });
