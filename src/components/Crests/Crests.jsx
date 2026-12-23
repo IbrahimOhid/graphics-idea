@@ -95,7 +95,7 @@ const Crests = () => {
               Ask about crests on WhatsApp
             </a>
             <a href="#contact" className={btnLine}>
-              Visit our shop
+              View Recent Work
             </a>
           </div>
         </div>
